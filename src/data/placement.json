@@ -1,0 +1,46 @@
+{
+  "highlights": {
+    "template": "stats",
+    "title": "Placement Highlights",
+    "intro": "The BBA Department has consistently delivered strong placement outcomes through a dedicated Training & Placement Cell and a wide corporate network.",
+    "stats": [
+      { "label": "Highest Package", "value": 12, "suffix": " LPA" },
+      { "label": "Average Package", "value": 4.5, "suffix": " LPA" },
+      { "label": "Students Placed", "value": 92, "suffix": "%" },
+      { "label": "Recruiting Companies", "value": 150, "suffix": "+" }
+    ],
+    "sections": [
+      { "heading": "Sector-wise Recruitment", "body": "Graduates have been placed across BFSI, FMCG, e-commerce, consulting, IT services and retail sectors." },
+      { "heading": "Training & Development", "body": "Pre-placement training includes aptitude workshops, group discussions, mock interviews and soft-skills sessions conducted throughout the final year." }
+    ]
+  },
+  "analysis": {
+    "template": "stats",
+    "title": "Placement Analysis",
+    "intro": "A year-on-year snapshot of placement performance across recent graduating batches.",
+    "stats": [
+      { "label": "2024-25 Batch Placed", "value": 92, "suffix": "%" },
+      { "label": "2023-24 Batch Placed", "value": 89, "suffix": "%" },
+      { "label": "2022-23 Batch Placed", "value": 87, "suffix": "%" },
+      { "label": "5-Year CAGR in Offers", "value": 14, "suffix": "%" }
+    ],
+    "sections": [
+      { "heading": "Trend Overview", "body": "Placement percentage and average package have shown a consistent upward trend over the last five years, driven by expanding corporate partnerships and curriculum upgrades." }
+    ]
+  },
+  "corporatePartners": {
+    "template": "clubs",
+    "title": "Corporate Partners",
+    "intro": "The department maintains active recruitment relationships with a diverse set of corporate partners across industries.",
+    "items": [
+      { "name": "TCS", "tagline": "IT Services" },
+      { "name": "HDFC Bank", "tagline": "BFSI" },
+      { "name": "ITC Limited", "tagline": "FMCG" },
+      { "name": "Amazon", "tagline": "E-commerce" },
+      { "name": "Deloitte", "tagline": "Consulting" },
+      { "name": "Byju's", "tagline": "EdTech" },
+      { "name": "Reliance Retail", "tagline": "Retail" },
+      { "name": "ICICI Prudential", "tagline": "Insurance" }
+    ]
+  }
+}

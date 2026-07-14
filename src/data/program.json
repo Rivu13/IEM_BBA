@@ -1,0 +1,28 @@
+{
+  "bbaSyllabus": {
+    "template": "documents",
+    "title": "BBA Syllabus",
+    "intro": "Syllabus documents are published for every admission batch. Select your batch below to download the applicable curriculum structure.",
+    "documents": [
+      { "label": "BBA Syllabus", "meta": "Batch 2025-2029", "file": "/pdfs/bba-syllabus-2025-2029.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2024-2028", "file": "/pdfs/bba-syllabus-2024-2028.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2023-2027", "file": "/pdfs/bba-syllabus-2023-2027.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2022-2026", "file": "/pdfs/bba-syllabus-2022-2026.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2021-2025", "file": "/pdfs/bba-syllabus-2021-2025.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2020-2024", "file": "/pdfs/bba-syllabus-2020-2024.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2019-2023", "file": "/pdfs/bba-syllabus-2019-2023.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2018-2022", "file": "/pdfs/bba-syllabus-2018-2022.pdf" },
+      { "label": "BBA Syllabus", "meta": "Batch 2017-2021", "file": "/pdfs/bba-syllabus-2017-2021.pdf" }
+    ]
+  },
+  "bbaBusinessAnalytics": {
+    "template": "info",
+    "title": "BBA in Business Analytics",
+    "intro": "A specialised 4-year programme blending core business administration with data-driven decision making — covering statistics, data visualisation, predictive modelling and business intelligence tools.",
+    "sections": [
+      { "heading": "Programme Focus", "body": "Students learn to apply analytics tools such as Excel, SQL, Power BI, Python and R to solve real business problems across marketing, finance and operations." },
+      { "heading": "Career Outcomes", "body": "Graduates are prepared for roles such as Business Analyst, Data Analyst, Marketing Analyst and Operations Analyst across consulting, IT, BFSI and e-commerce sectors." }
+    ],
+    "highlights": ["Data-driven curriculum", "Industry tools: SQL, Power BI, Python, R", "Strong placement pipeline into analytics roles"]
+  }
+}

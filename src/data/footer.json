@@ -1,0 +1,31 @@
+{
+  "about": "The Department of Business Administration (BBA) at IEM blends academic rigour with industry-relevant pedagogy to build the next generation of business leaders.",
+  "linkGroups": [
+    {
+      "heading": "Quick Links",
+      "links": [
+        { "label": "About Department", "path": "/about/department" },
+        { "label": "Program Brochure", "path": "/admission/program-brochure" },
+        { "label": "Placement Highlights", "path": "/placement/highlights" },
+        { "label": "Contact Us", "path": "/contact" }
+      ]
+    },
+    {
+      "heading": "Student Clubs",
+      "links": [
+        { "label": "Finance Club", "path": "/student-zone/clubs-and-cells" },
+        { "label": "HR Club", "path": "/student-zone/clubs-and-cells" },
+        { "label": "Analytics Club", "path": "/student-zone/clubs-and-cells" }
+      ]
+    },
+    {
+      "heading": "Accreditations",
+      "links": [
+        { "label": "NIRF", "path": "/about/accreditation" },
+        { "label": "NAAC", "path": "/about/accreditation" },
+        { "label": "AICTE", "path": "/about/accreditation" }
+      ]
+    }
+  ],
+  "copyright": "© 2026 Institute of Engineering & Management. All rights reserved."
+}

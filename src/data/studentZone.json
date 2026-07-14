@@ -1,0 +1,90 @@
+{
+  "classRoutines": {
+    "template": "documents",
+    "title": "Class Routines",
+    "intro": "Current and archived class routines for all semesters and batches.",
+    "documents": [
+      { "label": "Class Routine", "meta": "2024-25 · Odd Semester", "file": "/pdfs/class-routine-2024.pdf" },
+      { "label": "Class Routine", "meta": "2023-24 · Odd Semester", "file": "/pdfs/class-routine-2023.pdf" },
+      { "label": "Class Routine", "meta": "2022-23 · Odd Semester", "file": "/pdfs/class-routine-2022.pdf" },
+      { "label": "Class Routine", "meta": "2021-22 · Odd Semester", "file": "/pdfs/class-routine-2021.pdf" },
+      { "label": "Class Routine", "meta": "2020-21 · Odd Semester", "file": "/pdfs/class-routine-2020.pdf" },
+      { "label": "Class Routine", "meta": "2019-20 · Odd Semester", "file": "/pdfs/class-routine-2019.pdf" },
+      { "label": "Class Routine", "meta": "2018-19 · Odd Semester", "file": "/pdfs/class-routine-2018.pdf" }
+    ]
+  },
+  "achievementsAwards": {
+    "template": "info",
+    "title": "Student Achievements & Awards",
+    "intro": "Our students have consistently excelled in academics, sports, cultural events and inter-collegiate competitions.",
+    "sections": [
+      { "heading": "Academic Excellence", "body": "Multiple students have secured university gold medals and top ranks in university-level examinations over the past five years." },
+      { "heading": "Competitions & Fests", "body": "Students have won national-level business quiz competitions, case study challenges and management fests hosted by premier B-Schools." }
+    ],
+    "highlights": ["University gold medallists", "National case-study challenge winners", "Inter-college fest champions"]
+  },
+  "careerOpportunities": {
+    "template": "info",
+    "title": "Career Opportunities",
+    "intro": "BBA graduates from IEM pursue diverse career paths across corporate roles, higher studies and entrepreneurship.",
+    "sections": [
+      { "heading": "Corporate Careers", "body": "Roles in marketing, finance, HR, operations, analytics and consulting across MNCs, startups and PSUs." },
+      { "heading": "Higher Studies", "body": "Many graduates pursue MBA, PGDM or specialised master's programmes at premier national and international institutes." },
+      { "heading": "Entrepreneurship", "body": "The department supports student-led ventures through incubation guidance, mentorship and pitch events." }
+    ],
+    "highlights": ["Corporate roles across sectors", "Higher studies pathway (MBA/PGDM)", "Entrepreneurship & startup support"]
+  },
+  "clubsAndCells": {
+    "template": "clubs",
+    "title": "Student Clubs & Cells",
+    "intro": "Eleven active student-run clubs and cells offer hands-on experience in management functions, leadership and community engagement.",
+    "items": [
+      { "name": "Finance Club", "tagline": "Investment & markets learning" },
+      { "name": "HR Club", "tagline": "People management practices" },
+      { "name": "Marketing Club", "tagline": "Brand & campaign strategy" },
+      { "name": "Analytics Club", "tagline": "Data-driven decision making" },
+      { "name": "Entrepreneurship Cell", "tagline": "Startup mentorship & pitching" },
+      { "name": "Literary & Debate Club", "tagline": "Public speaking & discourse" },
+      { "name": "Cultural Club", "tagline": "Arts, music & performance" },
+      { "name": "Sports Club", "tagline": "Inter-college tournaments" },
+      { "name": "NSS Cell", "tagline": "Community & social service" },
+      { "name": "Photography Club", "tagline": "Visual storytelling" },
+      { "name": "Placement Cell", "tagline": "Training & recruitment support" }
+    ]
+  },
+  "researchProjects": {
+    "template": "info",
+    "title": "Research Projects",
+    "intro": "Faculty and Honours-with-Research students undertake applied research across marketing, finance, HR and sustainability domains.",
+    "sections": [
+      { "heading": "Faculty Research", "body": "Ongoing projects examine consumer behaviour, digital marketing effectiveness, financial inclusion and workplace well-being." },
+      { "heading": "Student Research", "body": "Honours-with-Research students complete a mentored dissertation in their final year, several of which have been published in peer-reviewed journals." }
+    ],
+    "highlights": ["Faculty-led applied research", "Student dissertations (Honours w/ Research)", "Journal publications"]
+  },
+  "alumniAssociation": {
+    "template": "info",
+    "title": "Alumni Association",
+    "intro": "The BBA Alumni Association connects graduates across industries and geographies, fostering mentorship and networking opportunities for current students.",
+    "sections": [
+      { "heading": "Mentorship Programme", "body": "Alumni regularly mentor current students on career planning, interview preparation and industry expectations." },
+      { "heading": "Alumni Meets", "body": "Annual alumni meets bring together graduates to reconnect, network and contribute to the department's growth." }
+    ],
+    "highlights": ["Active mentorship network", "Annual alumni meet", "Industry guest sessions by alumni"]
+  },
+  "rulesAndRegulations": {
+    "template": "accordion",
+    "title": "Rules & Regulations",
+    "intro": "Academic and administrative rules governing student conduct, attendance, examinations and campus discipline.",
+    "categories": [
+      { "heading": "Attendance Policy", "body": "A minimum of 75% attendance is mandatory in each subject to be eligible to sit for semester examinations." },
+      { "heading": "Examination Rules", "body": "Students must carry a valid ID card and admit card to all examinations; use of unfair means will lead to disciplinary action." },
+      { "heading": "Code of Conduct", "body": "Students are expected to maintain decorum on campus, including in classrooms, laboratories and common areas." },
+      { "heading": "Anti-Ragging Policy", "body": "Strict zero-tolerance anti-ragging policy is enforced in accordance with UGC/AICTE regulations." },
+      { "heading": "Grievance Redressal", "body": "Students may raise academic or administrative grievances through the Departmental Grievance Redressal Committee." },
+      { "heading": "Dress Code", "body": "Formal attire is mandatory during college hours and for all official events and presentations." },
+      { "heading": "Leave Policy", "body": "Leave of absence beyond 3 consecutive days requires prior written approval from the Head of Department." },
+      { "heading": "Use of ICT Facilities", "body": "Classroom ICT equipment and library digital resources must be used strictly for academic purposes." }
+    ]
+  }
+}

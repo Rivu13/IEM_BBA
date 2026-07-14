@@ -1,0 +1,68 @@
+{
+  "coursesOffered": {
+    "template": "info",
+    "title": "Courses Offered",
+    "intro": "The department offers three AICTE-approved, 4-year full-time undergraduate management programmes.",
+    "sections": [
+      { "heading": "BBA", "body": "A comprehensive 4-year programme covering core business disciplines — marketing, finance, HR, operations and analytics." },
+      { "heading": "BBA (Honours)", "body": "Builds on the core BBA curriculum with advanced specialisation courses and a stronger research component in the final year." },
+      { "heading": "BBA (Honours with Research)", "body": "Designed for students inclined towards research, culminating in an independent research dissertation under faculty mentorship." }
+    ],
+    "highlights": ["4-year full-time degree", "AICTE approved", "Multiple specialisation tracks", "Industry-integrated curriculum"],
+    "pdf": { "label": "Courses Offered", "meta": "Detailed Programme List", "file": "/pdfs/courses-offered.pdf" }
+  },
+  "eligibilityCriteria": {
+    "template": "info",
+    "title": "Eligibility Criteria",
+    "intro": "Candidates seeking admission to the BBA programmes must fulfil the following minimum eligibility requirements.",
+    "sections": [
+      { "heading": "Academic Qualification", "body": "10+2 or equivalent examination passed from a recognised board with a minimum of 45% aggregate marks (40% for reserved categories, as applicable)." },
+      { "heading": "Admission Process", "body": "Admission is based on merit in qualifying examinations and/or performance in the relevant management aptitude test, followed by a personal interview." }
+    ],
+    "highlights": ["10+2 pass with 45% aggregate", "Merit / entrance-based selection", "Personal interview round"],
+    "pdf": { "label": "Eligibility Criteria", "meta": "Official Document", "file": "/pdfs/eligibility-criteria.pdf" }
+  },
+  "programBrochure": {
+    "template": "documents",
+    "title": "Program Brochure",
+    "intro": "Download the official BBA department brochure for detailed programme structure, fee information and facilities.",
+    "documents": [
+      { "label": "BBA Department Brochure", "meta": "Official Brochure", "file": "/pdfs/program-brochure.pdf" }
+    ]
+  },
+  "ictClassrooms": {
+    "template": "gallery",
+    "title": "ICT Classrooms",
+    "intro": "All classrooms are equipped with Information & Communication Technology (ICT) tools — projectors, smart boards and audio systems — to support interactive teaching.",
+    "images": [
+      { "caption": "Smart Classroom 101" },
+      { "caption": "Smart Classroom 102" },
+      { "caption": "Seminar Hall with ICT Setup" },
+      { "caption": "Interactive Learning Lab" }
+    ],
+    "pdf": { "label": "ICT Classrooms", "meta": "Facilities Document", "file": "/pdfs/ict-classrooms.pdf" }
+  },
+  "generalLibrary": {
+    "template": "gallery",
+    "title": "General Library",
+    "intro": "The central library houses an extensive collection of management textbooks, journals, case study databases and digital resources.",
+    "images": [
+      { "caption": "Reading Hall" },
+      { "caption": "Reference Section" },
+      { "caption": "Digital Library Corner" },
+      { "caption": "Journal & Periodicals Section" }
+    ],
+    "pdf": { "label": "General Library", "meta": "Facilities Document", "file": "/pdfs/general-library.pdf" }
+  },
+  "departmentalLaboratory": {
+    "template": "gallery",
+    "title": "Departmental Laboratory",
+    "intro": "The Business Analytics Lab is equipped with industry-standard software for data analysis, financial modelling and simulation exercises.",
+    "images": [
+      { "caption": "Business Analytics Lab" },
+      { "caption": "Computing Workstations" },
+      { "caption": "Simulation Room" }
+    ],
+    "pdf": { "label": "Departmental Laboratory", "meta": "Facilities Document", "file": "/pdfs/departmental-lab.pdf" }
+  }
+}

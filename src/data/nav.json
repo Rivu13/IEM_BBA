@@ -1,0 +1,132 @@
+{
+  "topBar": {
+    "message": "For Admission or any other Queries Call +91 8010700500 or Visit Our Campus Today",
+    "phone": "+91 8010700500"
+  },
+  "brand": {
+    "leftLogoText": "IEM",
+    "leftLogoSub": "Institute of Engineering & Management",
+    "title": "Department of Business Administration (BBA)",
+    "rightLogoText": "UEM",
+    "rightLogoSub": "University of Engineering & Management"
+  },
+  "items": [
+    { "label": "Home", "path": "/" },
+    {
+      "label": "About Us",
+      "basePath": "/about",
+      "dropdown": [
+        { "label": "About IEM Group", "path": "/about/group" },
+        { "label": "Accreditation", "path": "/about/accreditation" },
+        { "label": "About BBA(H) Department", "path": "/about/department" },
+        { "label": "Message from the HOD", "path": "/about/hod-message" },
+        { "label": "Achievements of IEM Group", "path": "/about/achievements" },
+        {
+          "label": "Academic Calendar",
+          "path": "/about/academic-calendar",
+          "children": [
+            { "label": "2024", "path": "/about/academic-calendar#2024" },
+            { "label": "2023", "path": "/about/academic-calendar#2023" },
+            { "label": "2021", "path": "/about/academic-calendar#2021" }
+          ]
+        },
+        {
+          "label": "Advisory Committee",
+          "path": "/about/advisory-committee",
+          "children": [
+            {
+              "label": "Board of Studies",
+              "path": "/about/board-of-studies",
+              "children": [
+                { "label": "Committee", "path": "/about/board-of-studies/committee" },
+                { "label": "Minutes of Meeting", "path": "/about/board-of-studies/minutes-of-meeting" }
+              ]
+            },
+            { "label": "Departmental Committee", "path": "/about/departmental-committee" }
+          ]
+        },
+        {
+          "label": "Consultancy and Collaboration",
+          "path": "/about/consultancy-collaboration",
+          "children": [
+            { "label": "Collaboration", "path": "/about/consultancy-collaboration/collaboration" },
+            { "label": "Consultancy", "path": "/about/consultancy-collaboration/consultancy" }
+          ]
+        },
+        {
+          "label": "Holidays List",
+          "path": "/about/holidays",
+          "children": [
+            { "label": "2024", "path": "/about/holidays#2024" },
+            { "label": "2023", "path": "/about/holidays#2023" },
+            { "label": "2022", "path": "/about/holidays#2022" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Admission & Infrastructure",
+      "basePath": "/admission",
+      "dropdown": [
+        {
+          "label": "Admission",
+          "children": [
+            { "label": "Courses Offered", "path": "/admission/courses-offered" },
+            { "label": "Eligibility Criteria", "path": "/admission/eligibility-criteria" },
+            { "label": "Program Brochure", "path": "/admission/program-brochure" }
+          ]
+        },
+        {
+          "label": "Infrastructure",
+          "children": [
+            { "label": "ICT Classrooms", "path": "/admission/ict-classrooms" },
+            { "label": "General Library", "path": "/admission/general-library" },
+            { "label": "Departmental Laboratory", "path": "/admission/departmental-laboratory" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Program",
+      "basePath": "/program",
+      "dropdown": [
+        { "label": "BBA Syllabus", "path": "/program/bba-syllabus" },
+        { "label": "BBA in Business Analytics", "path": "/program/bba-business-analytics" }
+      ]
+    },
+    {
+      "label": "Placement",
+      "basePath": "/placement",
+      "dropdown": [
+        { "label": "Placement Highlights", "path": "/placement/highlights" },
+        { "label": "Placement Analysis", "path": "/placement/analysis" },
+        { "label": "Corporate Partners", "path": "/placement/corporate-partners" }
+      ]
+    },
+    {
+      "label": "Student Zone",
+      "basePath": "/student-zone",
+      "dropdown": [
+        { "label": "Class Routines", "path": "/student-zone/class-routines" },
+        { "label": "Student Achievements & Awards", "path": "/student-zone/achievements-awards" },
+        { "label": "Career Opportunities", "path": "/student-zone/career-opportunities" },
+        { "label": "Student Clubs & Cells", "path": "/student-zone/clubs-and-cells" },
+        { "label": "Research Projects", "path": "/student-zone/research-projects" },
+        { "label": "Alumni Association", "path": "/student-zone/alumni-association" },
+        { "label": "Rules & Regulations", "path": "/student-zone/rules-and-regulations" }
+      ]
+    },
+    {
+      "label": "Bulletin",
+      "basePath": "/bulletin",
+      "dropdown": [
+        { "label": "Notice Board", "path": "/bulletin/notice-board" },
+        { "label": "Conferences", "path": "/bulletin/conferences" },
+        { "label": "Events", "path": "/bulletin/events" },
+        { "label": "Magazines", "path": "/bulletin/magazines" },
+        { "label": "Gallery", "path": "/bulletin/gallery" }
+      ]
+    },
+    { "label": "Contact Us", "path": "/contact" }
+  ]
+}

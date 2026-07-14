@@ -1,0 +1,24 @@
+{
+  "title": "Contact Us",
+  "intro": "Reach out to the BBA Department for admissions, academic queries or general information.",
+  "address": {
+    "line1": "Institute of Engineering & Management",
+    "line2": "Ashram Campus, Sector V, Salt Lake",
+    "line3": "Kolkata, West Bengal - 700091, India"
+  },
+  "phones": [
+    { "label": "Admissions", "value": "+91 8010700500" },
+    { "label": "BBA Department", "value": "+91 33 2357 2995" }
+  ],
+  "emails": [
+    { "label": "Admissions", "value": "admissions@iem.edu.in" },
+    { "label": "BBA Department", "value": "bba@iem.edu.in" }
+  ],
+  "socials": [
+    { "label": "Facebook", "url": "#" },
+    { "label": "Instagram", "url": "#" },
+    { "label": "LinkedIn", "url": "#" },
+    { "label": "YouTube", "url": "#" }
+  ],
+  "officeHours": "Monday – Saturday, 10:00 AM – 5:00 PM"
+}

@@ -1,0 +1,344 @@
+{
+  "group": {
+    "template": "leaders",
+    "title": "About IEM Group",
+    "leadersHeading": "Our Leaders",
+    "leaders": [
+      {
+        "key": "lead1",
+        "name": "Prof. (Dr.) Satyajit Chakrabarti",
+        "designation": "Founder-Director, IEM – UEM Group",
+        "credentials": "B.Tech (NIT), M.Tech (IIT, Kharagpur), MBA (Missouri University, USA), Ph.D. (Burdwan University)"
+      },
+      {
+        "key": "lead2",
+        "name": "Prof. (Dr.) Satyajit Chakrabarti",
+        "designation": "Director & Vice Chancellor, IEM – UEM Group",
+        "credentials": "B.Tech (IEM), M.Tech (University of British Columbia, Vancouver, Canada), Ph.D (NIT, Agartala)"
+      },
+      {
+        "key": "lead3",
+        "name": "Prof. Banani Chakrabarti",
+        "designation": "Chancellor, UEM Kolkata",
+        "credentials": ""
+      }
+    ],
+    "aboutHeading": "About IEM Group",
+    "paragraphs": [
+      "Institute of Engineering & Management (IEM) is one of Eastern India's leading private technical education groups, established with a vision to build industry-ready professionals through quality education, research and innovation.",
+      "Founded over three decades ago, IEM has grown into a multi-campus group offering engineering, management and allied programmes, consistently ranked among the top institutes in West Bengal and Eastern India.",
+      "IEM's motto, 'Good Education, Good Jobs', drives every academic decision — from curriculum design to industry partnerships — ensuring graduates are prepared for real-world careers from day one."
+    ],
+    "awardImage": "award"
+  },
+  "accreditation": {
+    "template": "accreditationZoom",
+    "title": "Accreditation",
+    "heading": "Institute of Engineering & Management (IEM) is NAAC accredited with Grade 'A' in the year 2017",
+    "image": "accreditation",
+    "highlights": ["NAAC Grade A", "AICTE Approved", "NIRF Ranked", "UGC Recognised University Partner"]
+  },
+  "department": {
+    "template": "departmentInfo",
+    "title": "About BBA(H) Department",
+    "heading": "Department of Bachelor of Business Administration",
+    "paragraphs": [
+      "The Department of Business Management (BBA), Institute of Engineering & Management believes in three-level agenda, first, making a conducive classroom environment, second, dissemination of knowledge and third, the application of knowledge.",
+      "Apart from regular classroom training, here we offer the management education through innovative pedagogy like business case study sessions, summer, and winter internship programs, research and value added programs including industry speaks.",
+      "Department of BBA has acknowledged autonomy. Degree will jointly be given by IEM under University of Engineering & Management."
+    ],
+    "mission": "To assist students to understand and enjoy seamless nature of knowledge and encourage them to apply the acquired knowledge to practical use so that they become worthy, socially responsible good human beings. To foster creativity, innovation, and excellence through example based teaching-learning process imparted in the most simple and easily comprehensible way. To continuously upgrade knowledge base of our manpower, improve infrastructure and use of latest technology/pedagogical tools in our teaching learning methodology. Overall institutional growth is possible through continuous feedback from stakeholders that meets expectation of the students and their professional requirements.",
+    "vision": "To be a globally recognized department of Management known for outcome based education and application oriented research."
+  },
+  "hodMessage": {
+    "template": "hodMessage",
+    "title": "Message from the Head of Department",
+    "photo": "BBAhod",
+    "photoCaption": [
+      "Prof. (Dr.) Dibyendu Chattaraj, PhD (MAKAUT)",
+      "Associate Professor & Head",
+      "Department of Business Administration (BBA)",
+      "Institute of Engineering & Management, Kolkata",
+      "School of University of Engineering & Management, Kolkata"
+    ],
+    "heading": "Message from the Head of the Department, BBA, IEM Kolkata",
+    "paragraph": "Welcome to the department of Bachelor of Business Administration (BBA) at Institute of Engineering & Management (IEM). BBA, BBA (Honours) and BBA (Honours with Research) (AICTE approved) programme is a 4- year full time degree course which has acknowledged autonomy and degree will be given by University of Engineering & Management Kolkata. We have tied up with the prestigious Harvard Business School and Wadhwani Foundation for advancing our teaching learning process. The journey of the department of Business Administration started in the year of 2006. Over the years, we have grown our expertise to create a learning environment where management skills, leadership, knowledge and technology blend together. The Department of Business Management, Institute of Engineering & Management, believes in three-level agenda, first, making a conducive classroom environment, second, dissemination of knowledge and third, the application of knowledge. Apart from regular classroom training, here we offer best management education through innovative pedagogy like business case study sessions, summer and winter internship programs, research and value added programs including industry speaks. The uniqueness of this department lies in the fact that we accept students from varied background and from different qualities and after three years of rigorous training we prepare them as 'Ready Resource' for the organizations. Discipline is the key of our departmental success. This department always gives its initiatives in finding and implementing new pedagogy of teaching, such as implementing Film and Analysis method, Experiential Learning, Case Study methods, Role Playing methods, etc. The four-year bachelor programme in business administration moulds all the aspirants not only into market-ready professionals, but also the best resources corporate sector can have, both in India and abroad."
+  },
+  "achievements": {
+    "template": "achievementsList",
+    "title": "Achievements of IEM Group",
+    "bullets": [
+      "IEM has been ranked 'A' Category by NAAC (National Assessment and Accreditation Council).",
+      "IEM has ranked the 3rd best engineering college in West Bengal after IIT Kharagpur and NIT Durgapur by NIRF (National Institutional Ranking Framework), Ministry of HRD, Govt of India, and 79th all across India.",
+      "IEM has won the title of the \"Jewel of the East\" by Telegraph.",
+      "IEM has won the title of \"Picture Perfect\" by ABP Group.",
+      "IEM has achieved the best institute of India in Star News Award.",
+      "IEM organized IEMCON-2015 and IEMCON-2016 in University of British Columbia, Vancouver, Canada in association with IEEE Vancouver.",
+      "The educational group has one of the strongest Placement Cells in the country. Right from its inception both IEM have provided for 1 to 2 jobs on an average for all its students. The same story has been repeated even in the year 2016 with all students of both IEM getting 1 to 2 job offers on average."
+    ],
+    "images": ["award", "award1"],
+    "ghrdcHeading": "GHRDC Ranking BBA Results",
+    "ghrdcBullets": [
+      "IEM BBA ranked 7th Best BBA College of Eminence Ranking in India",
+      "IEM BBA ranked 2nd Best BBA College in East and Central Region",
+      "IEM BBA ranked 2nd of BBA Colleges in West Bengal"
+    ],
+    "finalImage": "award2"
+  },
+  "academicCalendar": {
+    "template": "documents",
+    "title": "Academic Calendar",
+    "intro": "Download the academic calendar for the current and previous sessions, including semester schedules, examination dates and holiday lists.",
+    "documents": [
+      { "label": "Academic Calendar 2024-25", "meta": "Odd & Even Semester", "file": "/pdfs/academic-calendar-2024.pdf", "anchor": "2024" },
+      { "label": "Academic Calendar 2023-24", "meta": "Odd & Even Semester", "file": "/pdfs/academic-calendar-2023.pdf", "anchor": "2023" },
+      { "label": "Academic Calendar 2021-22", "meta": "Odd & Even Semester", "file": "/pdfs/academic-calendar-2021.pdf", "anchor": "2021" }
+    ]
+  },
+  "advisoryCommittee": {
+    "template": "people",
+    "title": "Advisory Committee",
+    "intro": "The Advisory Committee comprises senior academicians and industry leaders who guide the department's strategic and academic direction.",
+    "members": [
+      { "name": "Prof. (Dr.) A. Sengupta", "role": "Chairperson, Advisory Committee" },
+      { "name": "Dr. R. Chatterjee", "role": "Industry Representative, HR Leader" },
+      { "name": "Dr. S. Banerjee", "role": "Academic Advisor" },
+      { "name": "Mr. K. Roy", "role": "Alumni Representative" }
+    ]
+  },
+  "boardOfStudies": {
+    "template": "membersTable",
+    "title": "Board of Studies",
+    "intro": "Members of the Board of Studies, Department of BBA, guiding curriculum design and academic standards.",
+    "columns": ["Sl. No.", "Name", "Designation/Profession", "Institution"],
+    "rows": [
+      ["1", "Prof. (Dr.) Dibyendu Chattaraj", "Chairman of BOS, HOD, Department of BBA, IEMK", "IEM Kolkata"],
+      ["2", "Prof.(Dr.) Saikat Chakrabarti", "Secretary, Assistant HOD, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["3", "Prof. Dr. Ajanta Ghosh", "Assistant HOD, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["4", "Prof. Sreeparna Guha", "Member, BOS, Faculty Member, Dept of BBA, IEM", "IEM Kolkata"],
+      ["5", "Prof. Suchana Roy", "Member, BOS, Faculty Member, Dept of BBA, IEM", "IEM Kolkata"],
+      ["6", "Prof. (Dr.) Soumik Gangopadhyay", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["7", "Prof. Sayan Karmakar", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["8", "Prof. Peu Das", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["9", "Prof. Priyanka Singh", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["10", "Prof. Dr. Shweta Kishore", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["11", "Prof. Doyel Mukherjee Prodhan", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["12", "Prof. Nayan Ranjan Mukerje", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["13", "Prof. Joysri Datta", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["14", "Prof. Kamalika Dasgupta", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["15", "Prof. Suchismita Paul", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["16", "Prof. Piyali Banerjee", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["17", "Prof. Suchandra Bose", "Member, BOS, Faculty Member, Dept. of BBA, IEM", "IEM Kolkata"],
+      ["18", "Prof. (Dr.) Preeti Sharma", "Member, BOS, Faculty Member, Dept. of BBA, UEMJ", "UEM Jaipur"],
+      ["19", "Prof. Sourav Banerjee", "Member, BOS, Faculty Member, Dept. of BBA, UEMJ", "UEM Jaipur"],
+      ["20", "Mr. Sayam Ray", "Decision Science Practice Lead, Tech Mahindra, Hyderabad", "Alumni Representative (IEM BBA)"],
+      ["21", "Mr. Sourav Haldar", "Director, S&P Global Market Intelligence, Kolkata", "Industry Representative"],
+      ["22", "Prof. (Dr.) Chandreyee Chowdhury", "Professor, Dept. of Computer Science & Engineering, Jadavpur University", "Academic Representative"],
+      ["23", "Prof. (Dr.) Rabin Mazumder", "Principal, Ashram Campus, IEM Kolkata", "IEM Kolkata"]
+    ]
+  },
+  "committee": {
+    "template": "documents",
+    "title": "Committee",
+    "intro": "Board of Studies committee documentation.",
+    "documents": [
+      { "label": "Board of Studies Committee", "meta": "Composition & Charter", "file": "/pdfs/committee.pdf" }
+    ]
+  },
+  "departmentalCommittee": {
+    "template": "committeeGroups",
+    "title": "Departmental Committee",
+    "intro": "Departmental committees constituted for academic and administrative functions within the Department of BBA.",
+    "groups": [
+      {
+        "heading": "Research Committee",
+        "members": [
+          { "name": "Prof. (Dr.) Debarati Ghosh", "role": "Convener" },
+          { "name": "Prof. Shukla Samajpati", "role": "Member" }
+        ]
+      },
+      {
+        "heading": "Syllabus Review Committee (SRC)",
+        "members": [
+          { "name": "Prof. (Dr.) Rabin Mazumder", "role": "Convener" },
+          { "name": "Prof. Dibyendu Chattaraj", "role": "Member" },
+          { "name": "Prof. (Dr.) Saikat Chakrabarti", "role": "Member" },
+          { "name": "Prof. (Dr.) Soumik Gangopadhyay", "role": "Member" },
+          { "name": "Prof Ajanta Ghosh", "role": "Member" },
+          { "name": "Prof. (Dr.) Bidushi Chakraborty", "role": "Member" },
+          { "name": "Prof Sreeparna Guha", "role": "Member" },
+          { "name": "Prof. Suchana Roy", "role": "Member" }
+        ]
+      },
+      {
+        "heading": "Library Committee",
+        "members": [
+          { "name": "Prof. (Dr.) Rabin Mazumder", "role": "Convener" },
+          { "name": "Bijoy Adhikari", "role": "Librarian, Ashram Campus" },
+          { "name": "Prof. (Dr.) Sundeep Singh Sondhi", "role": "Principal, Ashram Campus" },
+          { "name": "Prof. Dibyendu Chattaraj", "role": "Member" },
+          { "name": "Prof Ajanta Ghosh", "role": "Member" },
+          { "name": "Prof. (Dr.) Saikat Chakrabarti", "role": "Member" }
+        ]
+      },
+      {
+        "heading": "E-Cell Committee",
+        "members": [
+          { "name": "Prof. Dibyendu Chattaraj", "role": "Coordinator" },
+          { "name": "Prof. Suchana Roy", "role": "Coordinator" }
+        ]
+      },
+      {
+        "heading": "Project Committee",
+        "members": [
+          { "name": "Prof. Dibyendu Chattaraj", "role": "Coordinator" },
+          { "name": "Prof. Suchana Roy", "role": "Coordinator" }
+        ]
+      },
+      {
+        "heading": "Bridge Course Committee",
+        "members": [
+          { "name": "Sreeparna Guha", "role": "Coordinator" },
+          { "name": "Suchana Roy", "role": "Coordinator" },
+          { "name": "Sananda Halder", "role": "Coordinator" },
+          { "name": "Peu Das", "role": "Coordinator" }
+        ]
+      },
+      {
+        "heading": "Sports Committee",
+        "members": [
+          { "name": "Prof. Sayan Karmakar", "role": "Coordinator" },
+          { "name": "Prof. Suchandra Bose", "role": "Coordinator" }
+        ]
+      },
+      {
+        "heading": "Faculty Development Programme (FDP) Committee",
+        "members": [
+          { "name": "Prof. (Dr.) Bidushi Chakraborty", "role": "Convener" },
+          { "name": "Prof. (Dr.) Soumik Gangopadhyay", "role": "Member" },
+          { "name": "Prof. (Dr.) Saikat Chakrabarti", "role": "Member" },
+          { "name": "Prof. Sreeparna Guha", "role": "Member" },
+          { "name": "Prof. Suchana Roy", "role": "Member" },
+          { "name": "Prof. (Dr.) Shweta Kishore", "role": "Member" },
+          { "name": "Prof. Suchandra Bose", "role": "Member" },
+          { "name": "Prof. Kamalika Dasgupta", "role": "Member" },
+          { "name": "Prof. Joysri Datta", "role": "Member" },
+          { "name": "Prof. Sayan Karmakar", "role": "Member" }
+        ]
+      },
+      {
+        "heading": "Management Development Programme (MDP) and Consultancy Committee",
+        "members": [
+          { "name": "Prof. (Dr.) Soumik Gangopadhyay", "role": "Convener" },
+          { "name": "Prof. (Dr.) Rabin Mazumder", "role": "Member" },
+          { "name": "Prof. (Dr.) Saikat Chakrabarti", "role": "Member" }
+        ]
+      },
+      {
+        "heading": "Academic Coordinating Committee",
+        "members": [
+          { "name": "Prof. (Dr.) Saikat Chakrabarti", "role": "Coordinator" },
+          { "name": "Prof. Sreeparna Guha", "role": "Coordinator" }
+        ]
+      },
+      {
+        "heading": "PR Media Committee",
+        "members": [
+          { "name": "Prof. Joysri Datta", "role": "Coordinator" },
+          { "name": "Prof. Sayan Karmakar", "role": "Coordinator" }
+        ]
+      }
+    ]
+  },
+  "consultancyCollaboration": {
+    "template": "info",
+    "title": "Consultancy and Collaboration",
+    "intro": "The department actively collaborates with academic and corporate partners for research, training and consultancy projects. See the Collaboration and Consultancy pages for details and supporting documents.",
+    "highlights": ["Harvard Business School tie-up", "Wadhwani Foundation partnership", "Corporate training programmes"]
+  },
+  "collaboration": {
+    "template": "documents",
+    "title": "Collaboration",
+    "intro": "Academic and institutional collaborations undertaken by the Department of BBA.",
+    "documents": [
+      { "label": "Collaboration Details", "meta": "Department of BBA", "file": "/pdfs/collaboration.pdf" }
+    ]
+  },
+  "consultancy": {
+    "template": "consultancyTable",
+    "title": "Consultancy",
+    "intro": "Consultancy and Corporate Training Provided by the Faculty Members",
+    "columns": ["Names of the teacher-consultants", "Name of the consultancy project", "Consulting/Sponsoring agency with contact details", "Letter of Consultancies"],
+    "rows": [
+      { "consultant": "Dr. Saikat Chakrabarti", "project": "Consultant/ Principal Advisor-HRM & Business Strategy", "agency": "Shyamoli Paribahan Pvt. Ltd.", "file": "/pdfs/consult1.pdf" },
+      { "consultant": "Dr. Rabin Mazumder", "project": "Consultancy on digital marketing", "agency": "Shyamoli Paribahan Pvt. Ltd.", "file": "/pdfs/consult2.pdf" },
+      { "consultant": "Dr. Soumik Gangopadhyay", "project": "MDP on Developing Analytical Skill for Decision Making", "agency": "CESC, Kolkata", "file": "/pdfs/consult3.pdf" },
+      { "consultant": "Dr. Soumik Gangopadhyay", "project": "Consultancy on digital marketing", "agency": "Shyamoli Paribahan Pvt. Ltd.", "file": "/pdfs/consult4.pdf" }
+    ]
+  },
+  "holidays": {
+    "template": "documents",
+    "title": "Holidays List",
+    "intro": "Download the official list of holidays observed by the department for the academic session.",
+    "documents": [
+      { "label": "Holiday List 2024", "meta": "All Departments", "file": "/pdfs/holiday-list-2024.pdf", "anchor": "2024" },
+      { "label": "Holiday List 2023", "meta": "All Departments", "file": "/pdfs/holiday-list-2023.pdf", "anchor": "2023" },
+      { "label": "Holiday List 2022", "meta": "All Departments", "file": "/pdfs/holiday-list-2022.pdf", "anchor": "2022" }
+    ],
+    "table": {
+      "heading": "Holiday List 2022",
+      "columns": ["Name of Holidays", "Date(s)", "Day(s) of the week", "No. of Day(s)"],
+      "rows": [
+        ["New Year's Day", "01.01.2022", "Saturday", "0"],
+        ["Birthday of Netaji Subhas Chandra Bose", "23.01.2022", "Sunday", "0"],
+        ["Republic Day", "26.01.2022", "Wednesday", "1"],
+        ["Saraswati Puja (Vasant Panchami)", "05.02.2022", "Saturday", "0"],
+        ["Dol Yatra", "18.03.2022", "Friday", "1"],
+        ["Holi", "19.03.2022", "Saturday", "0"],
+        ["Birthday of Dr. B.R. Ambedkar & Mahavir Jayanti", "14.04.2022", "Thursday", "1"],
+        ["Bengali New Year's Day & Good Friday", "15.04.2022", "Friday", "1"],
+        ["May Day*", "01.05.2022", "Sunday", "0"],
+        ["Id-ul-Fitr**", "03.05.2022", "Tuesday", "1"],
+        ["Buddha Purnima", "16.05.2022", "Monday", "1"],
+        ["Eid-al-Adha (Bakri-Id)**", "10.07.2022", "Sunday", "0"],
+        ["Muharram", "09.08.2022", "Tuesday", "1"],
+        ["Independence Day", "15.08.2022", "Monday", "1"],
+        ["Janmastami", "19.08.2022", "Friday", "1"],
+        ["Biswakarma Puja", "17.09.2022", "Saturday", "0"],
+        ["Mahalaya", "25.09.2022", "Sunday", "0"],
+        ["Durga Puja – Maha Sasthi", "01.10.2022", "Saturday", "0"],
+        ["Durga Puja – Maha Saptami & Birthday of Gandhiji", "02.10.2022", "Sunday", "0"],
+        ["Durga Puja – Maha Astami", "03.10.2022", "Monday", "1"],
+        ["Durga Puja – Maha Nabami", "04.10.2022", "Tuesday", "1"],
+        ["Dussehra (Vijaya Dashami)", "05.10.2022", "Wednesday", "1"],
+        ["Lakshmi Puja & Fateha-Dwaz-Daham", "09.10.2022", "Sunday", "0"],
+        ["Kali Puja", "24.10.2022", "Monday", "1"],
+        ["Diwali", "25.10.2022", "Tuesday", "1"],
+        ["Bhatridwitya", "27.10.2022", "Thursday", "1"],
+        ["Chhat Puja", "30.10.2022", "Sunday", "0"],
+        ["Guru Nanak's Birthday", "08.11.2022", "Tuesday", "1"],
+        ["Christmas Day", "25.12.2022", "Sunday", "0"]
+      ]
+    }
+  },
+  "minutesOfMeeting": {
+    "template": "documents",
+    "title": "Minutes of Meeting",
+    "intro": "Minutes of meeting recorded for Board of Studies sessions, documenting curriculum decisions and academic resolutions.",
+    "documents": [
+      { "label": "MOM of BOS on 04.07.2019", "file": "/pdfs/mom1.pdf" },
+      { "label": "MOM of BOS on 11.11.2019", "file": "/pdfs/mom2.pdf" },
+      { "label": "MOM of BOS on 03.04.2020", "file": "/pdfs/mom3.pdf" },
+      { "label": "MOM of BOS on 03.04.2020", "file": "/pdfs/mom4.pdf" },
+      { "label": "MOM of BOS on 04.01.2021", "file": "/pdfs/mom5.pdf" },
+      { "label": "MOM of BOS on 29.06.2021", "file": "/pdfs/mom6.pdf" },
+      { "label": "MOM of BOS on 10.11.21", "file": "/pdfs/mom7.pdf" },
+      { "label": "MOM of BOS on 08.02.2022", "file": "/pdfs/mom8.pdf" },
+      { "label": "MOM of BOS on 27.06.2022", "file": "/pdfs/mom9.pdf" },
+      { "label": "MOM of BOS on 15.12.2022", "file": "/pdfs/mom10.pdf" },
+      { "label": "MOM of BOS on 30.06.2023", "file": "/pdfs/mom11.pdf" },
+      { "label": "MOM of BOS on 20.12.23", "file": "/pdfs/mom12.pdf" },
+      { "label": "MOM of BOS on 25.06.24", "file": "/pdfs/mom13.pdf" }
+    ]
+  }
+}

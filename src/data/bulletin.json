@@ -1,0 +1,57 @@
+{
+  "noticeBoard": {
+    "template": "documents",
+    "title": "Notice Board",
+    "intro": "Official notices and circulars issued by the department, archived by year.",
+    "documents": [
+      { "label": "Notice: Semester Exam Schedule", "meta": "2024-25", "file": "/pdfs/notice-2024-exam-schedule.pdf" },
+      { "label": "Notice: Internship Guidelines", "meta": "2024-25", "file": "/pdfs/notice-2024-internship.pdf" },
+      { "label": "Notice: Fee Payment Deadline", "meta": "2023-24", "file": "/pdfs/notice-2023-fee.pdf" },
+      { "label": "Notice: Holiday Declaration", "meta": "2022-23", "file": "/pdfs/notice-2022-holiday.pdf" },
+      { "label": "Notice: Orientation Programme", "meta": "2021-22", "file": "/pdfs/notice-2021-orientation.pdf" }
+    ]
+  },
+  "conferences": {
+    "template": "info",
+    "title": "Conferences",
+    "intro": "The department regularly organises and participates in national and international academic conferences.",
+    "sections": [
+      { "heading": "International Conference on Management & Analytics", "body": "An annual flagship conference bringing together academicians and industry leaders to discuss emerging trends in business and analytics." },
+      { "heading": "Faculty Participation", "body": "Faculty members regularly present research papers at conferences hosted by premier B-Schools across India and abroad." }
+    ],
+    "highlights": ["Annual flagship conference", "Faculty paper presentations", "Industry-academia dialogue"]
+  },
+  "events": {
+    "template": "info",
+    "title": "Events",
+    "intro": "A vibrant calendar of workshops, guest lectures, fests and industry interactions runs throughout the academic year.",
+    "sections": [
+      { "heading": "Industry Speak Series", "body": "Monthly sessions featuring industry leaders sharing insights on current business trends and career pathways." },
+      { "heading": "Annual Management Fest", "body": "A flagship multi-day fest featuring business case competitions, cultural events and guest speaker sessions." }
+    ],
+    "highlights": ["Monthly Industry Speak sessions", "Annual Management Fest", "Workshops & skill-building sessions"]
+  },
+  "magazines": {
+    "template": "documents",
+    "title": "Magazines",
+    "intro": "Department-published magazines and newsletters featuring student articles, event highlights and faculty contributions.",
+    "documents": [
+      { "label": "BBA Departmental Magazine", "meta": "Edition 2024-25", "file": "/pdfs/magazine-2024.pdf" },
+      { "label": "BBA Departmental Magazine", "meta": "Edition 2023-24", "file": "/pdfs/magazine-2023.pdf" },
+      { "label": "BBA Departmental Magazine", "meta": "Edition 2022-23", "file": "/pdfs/magazine-2022.pdf" }
+    ]
+  },
+  "gallery": {
+    "template": "gallery",
+    "title": "Gallery",
+    "intro": "Moments from departmental events, workshops, fests and campus life.",
+    "images": [
+      { "caption": "Annual Management Fest" },
+      { "caption": "Industry Guest Lecture" },
+      { "caption": "Case Study Workshop" },
+      { "caption": "Cultural Night" },
+      { "caption": "Graduation Day" },
+      { "caption": "Sports Meet" }
+    ]
+  }
+}

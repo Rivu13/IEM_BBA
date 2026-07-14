@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "eyebrow": "AICTE Approved · 4-Year Degree Programme",
+    "headline": "Build Your Business Career at IEM's BBA Department",
+    "highlightWord": "Business Career",
+    "description": "A 4-year AICTE-approved BBA, BBA (Honours) and BBA (Honours with Research) programme blending classroom rigour, industry immersion and a Harvard Business School-enriched pedagogy.",
+    "primaryCta": { "label": "Register Now", "path": "/admission/courses-offered" },
+    "trustBadges": ["NAAC Grade A", "AICTE Approved", "NIRF Ranked"],
+    "floatingStat": { "value": 31, "suffix": "+", "label": "Years of Excellence" },
+    "floatingBadge": { "label": "Golden Globe Tiger Award", "detail": "Best Management Institute" },
+    "slides": [
+      { "id": 1, "key": "home1", "caption": "IEM Ashram Campus" },
+      { "id": 2, "key": "home2", "caption": "Departmental Activities" },
+      { "id": 3, "key": "home3", "caption": "Campus Life at IEM" },
+      { "id": 4, "key": "home4", "caption": "Student Engagement" }
+    ]
+  },
+  "welcome": {
+    "heading": "Welcome to BBA Department, IEM",
+    "paragraphs": [
+      "Welcome to the Department of Bachelor of Business Administration (BBA) at Institute of Engineering & Management (IEM), School of University of Engineering And Management. BBA, BBA (Honours) and BBA (Honours with Research) (AICTE approved) programme is a 4-year full time degree course which has acknowledged autonomy, and the degree will be given by University of Engineering And Management, Kolkata.",
+      "We have tied up with the prestigious Harvard Business School and Wadhwani Foundation for advancing our teaching-learning process. The journey of the Department of BBA started in the year 2006. Over the years, we have grown our expertise to create a learning environment where management skills, leadership, knowledge and technology blend together."
+    ],
+    "highlights": [
+      "Three-level agenda: classroom environment, dissemination of knowledge, application of knowledge",
+      "Business case studies, internships, industry visits and research programmes",
+      "Film & Analysis, Experiential Learning, Case Study and Role Playing pedagogy",
+      "Graduates moulded into market-ready professionals, in India and abroad"
+    ],
+    "cta": { "label": "Learn More About Us", "path": "/about/department" },
+    "banner": { "key": "welcome", "alt": "IEM BBA Department Accreditations & Achievements" }
+  },
+  "quickLinks": [
+    { "name": "nirf", "key": "nirf", "url": "https://www.nirfindia.org/" },
+    { "name": "naac", "key": "naac", "url": "https://www.naac.gov.in/" },
+    { "name": "swayam", "key": "swayam", "url": "https://swayam.gov.in/" },
+    { "name": "ugc", "key": "ugc", "url": "https://www.ugc.gov.in/" },
+    { "name": "mhrd", "key": "mhrd", "url": "https://www.education.gov.in/" },
+    { "name": "finance_club", "key": "finance", "url": "/student-zone/clubs-and-cells" },
+    { "name": "aikyam_hr_club", "key": "aikyam", "url": "/student-zone/clubs-and-cells" },
+    { "name": "iem_analytica_bba", "key": "analytica", "url": "/student-zone/clubs-and-cells" },
+    { "name": "wbhed", "key": "wbhed", "url": "https://www.wbhed.gov.in/" }
+  ],
+  "locationContact": {
+    "mapEmbedUrl": "https://maps.google.com/maps?q=Institute%20of%20Engineering%20and%20Management%20Ashram%20Building%20Sector%20V%20Saltlake%20Kolkata&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "contactBlocks": [
+      {
+        "heading": "BBA(H) Department, IEM",
+        "address": "Ashram Campus, GN-34/2, Sector – V, Saltlake Electronics Complex, Kolkata – 700 091, West Bengal, India. (Next to Cognizant Technology Solutions Private Ltd, Near SDF Building, Opposite to Nalban Foodpark)",
+        "phones": ["+91 33 2357 2995"],
+        "email": "bba@iemcal.com"
+      },
+      {
+        "heading": "IEM Group Admissions Office",
+        "address": "Ashram Building, GN-34/2, Sector – V, Saltlake Electronics Complex, Kolkata – 700 091, West Bengal, India. (Next to Cognizant Technology Solutions Private Ltd, Near SDF Building, Opposite to Nalban Foodpark)",
+        "phones": ["+91 8010700500", "+91 33 2357 2995", "+91 33 2357 2059"],
+        "fax": "+91 33 2357 2995",
+        "email": "admissions@iemcal.com"
+      }
+    ]
+  }
+}
