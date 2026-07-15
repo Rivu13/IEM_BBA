@@ -4,54 +4,102 @@
     "title": "Notice Board",
     "intro": "Official notices and circulars issued by the department, archived by year.",
     "documents": [
-      { "label": "Notice: Semester Exam Schedule", "meta": "2024-25", "file": "/pdfs/notice-2024-exam-schedule.pdf" },
-      { "label": "Notice: Internship Guidelines", "meta": "2024-25", "file": "/pdfs/notice-2024-internship.pdf" },
-      { "label": "Notice: Fee Payment Deadline", "meta": "2023-24", "file": "/pdfs/notice-2023-fee.pdf" },
-      { "label": "Notice: Holiday Declaration", "meta": "2022-23", "file": "/pdfs/notice-2022-holiday.pdf" },
-      { "label": "Notice: Orientation Programme", "meta": "2021-22", "file": "/pdfs/notice-2021-orientation.pdf" }
+      { "label": "Notice Board", "meta": "2024", "file": "/pdfs/notice-board-2024.pdf", "anchor": "2024" },
+      { "label": "Notice Board", "meta": "2023", "file": "/pdfs/notice-board-2023.pdf", "anchor": "2023" },
+      { "label": "Notice Board", "meta": "2022", "file": "/pdfs/notice-board-2022.pdf", "anchor": "2022" },
+      { "label": "Notice Board", "meta": "2021", "file": "/pdfs/notice-board-2021.pdf", "anchor": "2021" }
     ]
   },
-  "conferences": {
-    "template": "info",
-    "title": "Conferences",
-    "intro": "The department regularly organises and participates in national and international academic conferences.",
-    "sections": [
-      { "heading": "International Conference on Management & Analytics", "body": "An annual flagship conference bringing together academicians and industry leaders to discuss emerging trends in business and analytics." },
-      { "heading": "Faculty Participation", "body": "Faculty members regularly present research papers at conferences hosted by premier B-Schools across India and abroad." }
-    ],
-    "highlights": ["Annual flagship conference", "Faculty paper presentations", "Industry-academia dialogue"]
+  "iemIrpss": {
+    "template": "documents",
+    "title": "IEM – IRPSS",
+    "documents": [
+      { "label": "IEM – IRPSS", "meta": "Conference", "file": "/pdfs/iem-irpss.pdf" }
+    ]
+  },
+  "iscIem": {
+    "template": "documents",
+    "title": "ISC – IEM",
+    "documents": [
+      { "label": "ISC – IEM", "meta": "Conference", "file": "/pdfs/isc-iem.pdf" }
+    ]
   },
   "events": {
-    "template": "info",
+    "template": "documents",
     "title": "Events",
-    "intro": "A vibrant calendar of workshops, guest lectures, fests and industry interactions runs throughout the academic year.",
-    "sections": [
-      { "heading": "Industry Speak Series", "body": "Monthly sessions featuring industry leaders sharing insights on current business trends and career pathways." },
-      { "heading": "Annual Management Fest", "body": "A flagship multi-day fest featuring business case competitions, cultural events and guest speaker sessions." }
-    ],
-    "highlights": ["Monthly Industry Speak sessions", "Annual Management Fest", "Workshops & skill-building sessions"]
+    "intro": "A vibrant calendar of workshops, guest lectures, fests and industry interactions, archived by year.",
+    "documents": [
+      { "label": "Events", "meta": "2024", "file": "/pdfs/events-2024.pdf", "anchor": "2024" },
+      { "label": "Events", "meta": "2023", "file": "/pdfs/events-2023.pdf", "anchor": "2023" },
+      { "label": "Events", "meta": "2022", "file": "/pdfs/events-2022.pdf", "anchor": "2022" },
+      { "label": "Events", "meta": "2021", "file": "/pdfs/events-2021.pdf", "anchor": "2021" },
+      { "label": "Events", "meta": "2020", "file": "/pdfs/events-2020.pdf", "anchor": "2020" },
+      { "label": "Events", "meta": "2019", "file": "/pdfs/events-2019.pdf", "anchor": "2019" },
+      { "label": "Events", "meta": "2018", "file": "/pdfs/events-2018.pdf", "anchor": "2018" }
+    ]
   },
   "magazines": {
     "template": "documents",
     "title": "Magazines",
     "intro": "Department-published magazines and newsletters featuring student articles, event highlights and faculty contributions.",
     "documents": [
-      { "label": "BBA Departmental Magazine", "meta": "Edition 2024-25", "file": "/pdfs/magazine-2024.pdf" },
-      { "label": "BBA Departmental Magazine", "meta": "Edition 2023-24", "file": "/pdfs/magazine-2023.pdf" },
-      { "label": "BBA Departmental Magazine", "meta": "Edition 2022-23", "file": "/pdfs/magazine-2022.pdf" }
+      { "label": "Issue 1 Volume 1", "file": "/pdfs/magazine-issue1-vol1.pdf", "anchor": "issue-1-volume-1" },
+      { "label": "Issue 2 Volume 1", "file": "/pdfs/magazine-issue2-vol1.pdf", "anchor": "issue-2-volume-1" }
     ]
   },
   "gallery": {
     "template": "gallery",
     "title": "Gallery",
-    "intro": "Moments from departmental events, workshops, fests and campus life.",
-    "images": [
-      { "caption": "Annual Management Fest" },
-      { "caption": "Industry Guest Lecture" },
-      { "caption": "Case Study Workshop" },
-      { "caption": "Cultural Night" },
-      { "caption": "Graduation Day" },
-      { "caption": "Sports Meet" }
+    "intro": "Moments from departmental events, workshops, fests and campus life, archived by year.",
+    "groups": [
+      {
+        "year": "2024",
+        "anchor": "2024",
+        "images": [
+          { "caption": "Annual Management Fest" },
+          { "caption": "Industry Guest Lecture" },
+          { "caption": "Case Study Workshop" }
+        ]
+      },
+      {
+        "year": "2023",
+        "anchor": "2023",
+        "images": [
+          { "caption": "Cultural Night" },
+          { "caption": "Graduation Day" },
+          { "caption": "Sports Meet" }
+        ]
+      },
+      {
+        "year": "2022",
+        "anchor": "2022",
+        "images": [
+          { "caption": "Freshers' Welcome" },
+          { "caption": "Business Case Competition" }
+        ]
+      },
+      {
+        "year": "2021",
+        "anchor": "2021",
+        "images": [
+          { "caption": "Virtual Industry Speak" },
+          { "caption": "Online Cultural Fest" }
+        ]
+      }
+    ]
+  },
+  "copyrightsTermsOfUse": {
+    "template": "info",
+    "title": "Copyrights & Terms of Use",
+    "sections": [
+      {
+        "heading": "Copyright",
+        "body": "All content published on this website, including text, images, logos and documents, is the property of the Department of Business Administration (BBA), Institute of Engineering & Management, unless otherwise credited. Reproduction or redistribution of any material without prior written permission is prohibited."
+      },
+      {
+        "heading": "Terms of Use",
+        "body": "This website is provided for informational purposes only. While every effort is made to keep the information accurate and up to date, the department makes no warranties about the completeness or reliability of the content. Use of this website is at your own risk."
+      }
     ]
   }
 }

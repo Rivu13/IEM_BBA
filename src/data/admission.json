@@ -31,38 +31,27 @@
     ]
   },
   "ictClassrooms": {
-    "template": "gallery",
+    "template": "documents",
     "title": "ICT Classrooms",
     "intro": "All classrooms are equipped with Information & Communication Technology (ICT) tools — projectors, smart boards and audio systems — to support interactive teaching.",
-    "images": [
-      { "caption": "Smart Classroom 101" },
-      { "caption": "Smart Classroom 102" },
-      { "caption": "Seminar Hall with ICT Setup" },
-      { "caption": "Interactive Learning Lab" }
-    ],
-    "pdf": { "label": "ICT Classrooms", "meta": "Facilities Document", "file": "/pdfs/ict-classrooms.pdf" }
+    "documents": [
+      { "label": "ICT Classrooms", "meta": "Facilities Document", "file": "/pdfs/ict-classrooms.pdf" }
+    ]
   },
   "generalLibrary": {
-    "template": "gallery",
+    "template": "documents",
     "title": "General Library",
     "intro": "The central library houses an extensive collection of management textbooks, journals, case study databases and digital resources.",
-    "images": [
-      { "caption": "Reading Hall" },
-      { "caption": "Reference Section" },
-      { "caption": "Digital Library Corner" },
-      { "caption": "Journal & Periodicals Section" }
-    ],
-    "pdf": { "label": "General Library", "meta": "Facilities Document", "file": "/pdfs/general-library.pdf" }
+    "documents": [
+      { "label": "General Library", "meta": "Facilities Document", "file": "/pdfs/general-library.pdf" }
+    ]
   },
   "departmentalLaboratory": {
-    "template": "gallery",
+    "template": "documents",
     "title": "Departmental Laboratory",
     "intro": "The Business Analytics Lab is equipped with industry-standard software for data analysis, financial modelling and simulation exercises.",
-    "images": [
-      { "caption": "Business Analytics Lab" },
-      { "caption": "Computing Workstations" },
-      { "caption": "Simulation Room" }
-    ],
-    "pdf": { "label": "Departmental Laboratory", "meta": "Facilities Document", "file": "/pdfs/departmental-lab.pdf" }
+    "documents": [
+      { "label": "Departmental Laboratory", "meta": "Facilities Document", "file": "/pdfs/departmental-lab.pdf" }
+    ]
   }
 }

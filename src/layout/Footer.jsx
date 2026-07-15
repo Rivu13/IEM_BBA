@@ -49,11 +49,9 @@ export default function Footer() {
           <h4 className="font-display text-sm font-semibold text-white">Get in Touch</h4>
           <div className="flex items-start gap-2 text-sm text-ink-400">
             <MapPin size={16} className="mt-0.5 shrink-0" />
-            <span>
-              {contact.address.line1}, {contact.address.line2}, {contact.address.line3}
-            </span>
+            <span>{contact.offices[0].address.join(', ')}</span>
           </div>
-          {contact.phones.map((p) => (
+          {contact.offices[0].phones.map((p) => (
             <a key={p.value} href={`tel:${p.value}`} className="flex items-center gap-2 text-sm text-ink-400 hover:text-accent-300">
               <Phone size={16} className="shrink-0" />
               {p.value}

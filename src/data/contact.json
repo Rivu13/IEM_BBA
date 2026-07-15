@@ -1,24 +1,33 @@
 {
   "title": "Contact Us",
-  "intro": "Reach out to the BBA Department for admissions, academic queries or general information.",
-  "address": {
-    "line1": "Institute of Engineering & Management",
-    "line2": "Ashram Campus, Sector V, Salt Lake",
-    "line3": "Kolkata, West Bengal - 700091, India"
-  },
-  "phones": [
-    { "label": "Admissions", "value": "+91 8010700500" },
-    { "label": "BBA Department", "value": "+91 33 2357 2995" }
+  "offices": [
+    {
+      "name": "BBA Department, IEM",
+      "address": [
+        "Ashram Campus, GN-34/2, Sector – V, Saltlake Electronics Complex",
+        "Kolkata – 700 091, West Bengal, India.",
+        "(Next to Cognizant Technology Solutions Private Ltd, Near SDF Building, Opposite to Nalban Foodpark)"
+      ],
+      "phones": [{ "label": "Phone No.", "value": "+91 33 2357 2995" }],
+      "emails": [{ "label": "Email", "value": "bba@iemcal.com" }]
+    },
+    {
+      "name": "IEM Group Admissions Office",
+      "address": [
+        "Ashram Building, GN-34/2, Sector – V, Saltlake Electronics Complex",
+        "Kolkata – 700 091, West Bengal, India.",
+        "(Next to Cognizant Technology Solutions Private Ltd, Near SDF Building, Opposite to Nalban Foodpark)"
+      ],
+      "phones": [{ "label": "Phone No.", "value": "+91 8010700500, +91 33 2357 2995, +91 33 2357 2059" }],
+      "fax": "+91 33 2357 2995",
+      "emails": [{ "label": "Email (Admissions)", "value": "admissions@iemcal.com" }]
+    }
   ],
-  "emails": [
-    { "label": "Admissions", "value": "admissions@iem.edu.in" },
-    { "label": "BBA Department", "value": "bba@iem.edu.in" }
-  ],
+  "mapEmbedUrl": "https://maps.google.com/maps?q=Institute%20of%20Engineering%20and%20Management%20Ashram%20Building%20Sector%20V%20Saltlake%20Kolkata&t=&z=15&ie=UTF8&iwloc=&output=embed",
   "socials": [
     { "label": "Facebook", "url": "#" },
     { "label": "Instagram", "url": "#" },
     { "label": "LinkedIn", "url": "#" },
     { "label": "YouTube", "url": "#" }
-  ],
-  "officeHours": "Monday – Saturday, 10:00 AM – 5:00 PM"
+  ]
 }

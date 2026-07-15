@@ -1,28 +1,62 @@
 {
+  "bbaAboutCourse": {
+    "template": "info",
+    "title": "About the Course",
+    "sections": [
+      {
+        "heading": "Bachelor of Business Administration (BBA)",
+        "body": "BBA, BBA (Honours) and BBA (Honours with Research) (AICTE approved) programme is a 4- year full time degree course which has acknowledged autonomy and degree will be given by University of Engineering & Management Kolkata. We have tied up with the prestigious Harvard Business School and Wadhwani Foundation for advancing our teaching learning process. The journey of the department of Business Administration started in the year of 2006. Over the years, we have grown our expertise to create a learning environment where management skills, leadership, knowledge and technology blend together. The Department of Business Management ,Institute of Engineering & Management, believes in three-level agenda, first, making a conducive classroom environment, second, dissemination of knowledge and third, the application of knowledge. Apart from regular classroom training, here we offer best management education through innovative pedagogy like business case study sessions, summer and winter internship programs, research and value added programs including industry speaks. The uniqueness of this department lies in the fact that we accept students from varied background and from different qualities and after three years of rigorous training we prepare them as 'Ready Resource' for the organizations. Discipline is the key of our departmental success. This department always gives its initiatives in finding and implementing new pedagogy of teaching, such as implementing Film and Analysis method, Experiential Learning, Case Study methods, Role Playing methods, etc. The four-year bachelor programme in business administration moulds all the aspirants not only into market-ready professionals, but also the best resources corporate sector can have, both in India and abroad."
+      }
+    ]
+  },
+  "bbaPeoPso": {
+    "template": "documents",
+    "title": "PEO/PSO",
+    "documents": [
+      { "label": "PEO / PSO", "meta": "Programme Educational Objectives & Programme Specific Outcomes", "file": "/pdfs/peo-pso.pdf" }
+    ]
+  },
   "bbaSyllabus": {
     "template": "documents",
     "title": "BBA Syllabus",
     "intro": "Syllabus documents are published for every admission batch. Select your batch below to download the applicable curriculum structure.",
     "documents": [
-      { "label": "BBA Syllabus", "meta": "Batch 2025-2029", "file": "/pdfs/bba-syllabus-2025-2029.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2024-2028", "file": "/pdfs/bba-syllabus-2024-2028.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2023-2027", "file": "/pdfs/bba-syllabus-2023-2027.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2022-2026", "file": "/pdfs/bba-syllabus-2022-2026.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2021-2025", "file": "/pdfs/bba-syllabus-2021-2025.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2020-2024", "file": "/pdfs/bba-syllabus-2020-2024.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2019-2023", "file": "/pdfs/bba-syllabus-2019-2023.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2018-2022", "file": "/pdfs/bba-syllabus-2018-2022.pdf" },
-      { "label": "BBA Syllabus", "meta": "Batch 2017-2021", "file": "/pdfs/bba-syllabus-2017-2021.pdf" }
+      { "label": "BBA Syllabus", "meta": "Batch 2025-2029", "file": "/pdfs/bba-syllabus-2025-2029.pdf", "anchor": "2025-2029" },
+      { "label": "BBA Syllabus", "meta": "Batch 2024-2028", "file": "/pdfs/bba-syllabus-2024-2028.pdf", "anchor": "2024-2028" },
+      { "label": "BBA Syllabus", "meta": "Batch 2023-2027", "file": "/pdfs/bba-syllabus-2023-2027.pdf", "anchor": "2023-2027" },
+      { "label": "BBA Syllabus", "meta": "Batch 2022-2026", "file": "/pdfs/bba-syllabus-2022-2026.pdf", "anchor": "2022-2026" },
+      { "label": "BBA Syllabus", "meta": "Batch 2021-2025", "file": "/pdfs/bba-syllabus-2021-2025.pdf", "anchor": "2021-2025" },
+      { "label": "BBA Syllabus", "meta": "Batch 2020-2024", "file": "/pdfs/bba-syllabus-2020-2024.pdf", "anchor": "2020-2024" },
+      { "label": "BBA Syllabus", "meta": "Batch 2019-2023", "file": "/pdfs/bba-syllabus-2019-2023.pdf", "anchor": "2019-2023" },
+      { "label": "BBA Syllabus", "meta": "Batch 2018-2022", "file": "/pdfs/bba-syllabus-2018-2022.pdf", "anchor": "2018-2022" },
+      { "label": "BBA Syllabus", "meta": "Batch 2017-2021", "file": "/pdfs/bba-syllabus-2017-2021.pdf", "anchor": "2017-2021" }
     ]
   },
-  "bbaBusinessAnalytics": {
+  "bbaAnalyticsAboutCourse": {
     "template": "info",
-    "title": "BBA in Business Analytics",
-    "intro": "A specialised 4-year programme blending core business administration with data-driven decision making — covering statistics, data visualisation, predictive modelling and business intelligence tools.",
+    "title": "About the Course",
     "sections": [
-      { "heading": "Programme Focus", "body": "Students learn to apply analytics tools such as Excel, SQL, Power BI, Python and R to solve real business problems across marketing, finance and operations." },
-      { "heading": "Career Outcomes", "body": "Graduates are prepared for roles such as Business Analyst, Data Analyst, Marketing Analyst and Operations Analyst across consulting, IT, BFSI and e-commerce sectors." }
-    ],
-    "highlights": ["Data-driven curriculum", "Industry tools: SQL, Power BI, Python, R", "Strong placement pipeline into analytics roles"]
+      {
+        "heading": "Bachelor of Business Administration (BBA) in Business Analytics",
+        "body": "The Bachelor of Business Administration (BBA) in Business Analytics is a three-year degree Program comprises including Summer Internship Program and Soft Skills Labs. These courses are spread over six semesters. The students are also holistically taught and trained through the concept of Integrated Learning Programme, involving class room sessions, Group Discussions, Mock tests, Interviews designed and executed by Academicians and Industry experts. Domain knowledge and soft skills are rigorously included in the learning sessions comprises of courses related to Economics, Entrepreneurship, Communication, Statistics, Psychology, Operation research, Law as general subjects to learn. An aspirant can acquire knowledge in connection with business issues and can equip themselves to solve business problems. The course can also prepare them better for efficient and effective decisions. The course is aimed to create better leader for future."
+      }
+    ]
+  },
+  "bbaAnalyticsPeoPso": {
+    "template": "documents",
+    "title": "PEO/PSO",
+    "documents": [
+      { "label": "PEO / PSO", "meta": "Programme Educational Objectives & Programme Specific Outcomes", "file": "/pdfs/peo-pso.pdf" }
+    ]
+  },
+  "bbaAnalyticsSyllabus": {
+    "template": "documents",
+    "title": "BBA in Business Analytics — Syllabus",
+    "intro": "Syllabus documents for the BBA in Business Analytics programme, published for every admission batch.",
+    "documents": [
+      { "label": "BBA in Business Analytics Syllabus", "meta": "Batch 2023-2027", "file": "/pdfs/bba-analytics-syllabus-2023-2027.pdf", "anchor": "2023-2027" },
+      { "label": "BBA in Business Analytics Syllabus", "meta": "Batch 2022-2025", "file": "/pdfs/bba-analytics-syllabus-2022-2025.pdf", "anchor": "2022-2025" },
+      { "label": "BBA in Business Analytics Syllabus", "meta": "Batch 2021-2024", "file": "/pdfs/bba-analytics-syllabus-2021-2024.pdf", "anchor": "2021-2024" }
+    ]
   }
 }

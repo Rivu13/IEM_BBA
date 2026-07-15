@@ -90,16 +90,52 @@
       "label": "Program",
       "basePath": "/program",
       "dropdown": [
-        { "label": "BBA Syllabus", "path": "/program/bba-syllabus" },
-        { "label": "BBA in Business Analytics", "path": "/program/bba-business-analytics" }
+        {
+          "label": "BBA",
+          "children": [
+            { "label": "About the Course", "path": "/program/bba-about-course" },
+            { "label": "PEO/PSO", "path": "/program/bba-peo-pso" },
+            {
+              "label": "Syllabus",
+              "path": "/program/bba-syllabus",
+              "children": [
+                { "label": "2025-2029", "path": "/program/bba-syllabus#2025-2029" },
+                { "label": "2024-2028", "path": "/program/bba-syllabus#2024-2028" },
+                { "label": "2023-27", "path": "/program/bba-syllabus#2023-2027" },
+                { "label": "2022-25", "path": "/program/bba-syllabus#2022-2026" },
+                { "label": "2021-24", "path": "/program/bba-syllabus#2021-2025" },
+                { "label": "2020-23", "path": "/program/bba-syllabus#2020-2024" },
+                { "label": "2019-22", "path": "/program/bba-syllabus#2019-2023" },
+                { "label": "2018-21", "path": "/program/bba-syllabus#2018-2022" },
+                { "label": "2017-20", "path": "/program/bba-syllabus#2017-2021" }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "BBA in Business Analytics",
+          "children": [
+            { "label": "About the Course", "path": "/program/bba-analytics-about-course" },
+            { "label": "PEO/PSO", "path": "/program/bba-analytics-peo-pso" },
+            {
+              "label": "Syllabus",
+              "path": "/program/bba-analytics-syllabus",
+              "children": [
+                { "label": "2023-27", "path": "/program/bba-analytics-syllabus#2023-2027" },
+                { "label": "2022-2025", "path": "/program/bba-analytics-syllabus#2022-2025" },
+                { "label": "2021-24", "path": "/program/bba-analytics-syllabus#2021-2024" }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
       "label": "Placement",
       "basePath": "/placement",
       "dropdown": [
-        { "label": "Placement Highlights", "path": "/placement/highlights" },
-        { "label": "Placement Analysis", "path": "/placement/analysis" },
+        { "label": "Placement Highlights BBA", "path": "/placement/highlights" },
+        { "label": "Placement Analysis BBA", "path": "/placement/analysis" },
         { "label": "Corporate Partners", "path": "/placement/corporate-partners" }
       ]
     },
@@ -120,11 +156,55 @@
       "label": "Bulletin",
       "basePath": "/bulletin",
       "dropdown": [
-        { "label": "Notice Board", "path": "/bulletin/notice-board" },
-        { "label": "Conferences", "path": "/bulletin/conferences" },
-        { "label": "Events", "path": "/bulletin/events" },
-        { "label": "Magazines", "path": "/bulletin/magazines" },
-        { "label": "Gallery", "path": "/bulletin/gallery" }
+        {
+          "label": "Notice Board",
+          "path": "/bulletin/notice-board",
+          "children": [
+            { "label": "Notice Board – 2024", "path": "/bulletin/notice-board#2024" },
+            { "label": "Notice Board – 2023", "path": "/bulletin/notice-board#2023" },
+            { "label": "Notice Board – 2022", "path": "/bulletin/notice-board#2022" },
+            { "label": "Notice Board – 2021", "path": "/bulletin/notice-board#2021" }
+          ]
+        },
+        {
+          "label": "Conference",
+          "children": [
+            { "label": "IEM – IRPSS", "path": "/bulletin/conference/iem-irpss" },
+            { "label": "ISC – IEM", "path": "/bulletin/conference/isc-iem" }
+          ]
+        },
+        {
+          "label": "Events",
+          "path": "/bulletin/events",
+          "children": [
+            { "label": "2024", "path": "/bulletin/events#2024" },
+            { "label": "2023", "path": "/bulletin/events#2023" },
+            { "label": "2022", "path": "/bulletin/events#2022" },
+            { "label": "2021", "path": "/bulletin/events#2021" },
+            { "label": "2020", "path": "/bulletin/events#2020" },
+            { "label": "2019", "path": "/bulletin/events#2019" },
+            { "label": "2018", "path": "/bulletin/events#2018" }
+          ]
+        },
+        {
+          "label": "Magazines",
+          "path": "/bulletin/magazines",
+          "children": [
+            { "label": "Issue 1 Volume 1", "path": "/bulletin/magazines#issue-1-volume-1" },
+            { "label": "Issue 2 Volume 1", "path": "/bulletin/magazines#issue-2-volume-1" }
+          ]
+        },
+        {
+          "label": "Gallery",
+          "path": "/bulletin/gallery",
+          "children": [
+            { "label": "2024", "path": "/bulletin/gallery#2024" },
+            { "label": "2023", "path": "/bulletin/gallery#2023" },
+            { "label": "2022", "path": "/bulletin/gallery#2022" },
+            { "label": "2021", "path": "/bulletin/gallery#2021" }
+          ]
+        },
+        { "label": "Copyrights & Terms of Use", "path": "/bulletin/copyrights-terms-of-use" }
       ]
     },
     { "label": "Contact Us", "path": "/contact" }

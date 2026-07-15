@@ -1,63 +1,78 @@
-import { Clock, Mail, MapPin, Phone } from 'lucide-react'
+import { Mail, MapPin, Phone, Printer } from 'lucide-react'
 import contact from '../../data/contact.json'
 import PageHeader from '../common/PageHeader'
 import AnimatedSection from '../common/AnimatedSection'
 import Card from '../common/Card'
-import ImagePlaceholder from '../common/ImagePlaceholder'
 
 export default function ContactPage() {
   return (
     <div>
       <PageHeader title={contact.title} trail={[{ label: 'Contact Us' }]} />
       <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 lg:grid-cols-2 lg:py-20">
-        <AnimatedSection className="flex flex-col gap-6">
-          <p className="text-lg leading-relaxed text-ink-600">{contact.intro}</p>
+        <div className="flex flex-col gap-6">
+          {contact.offices.map((office, i) => (
+            <AnimatedSection key={office.name} delay={i * 0.08}>
+              <Card className="flex flex-col gap-3" hover={false}>
+                <h3 className="font-display text-lg font-semibold text-ink-800">{office.name}</h3>
 
-          <Card className="flex items-start gap-3" hover={false}>
-            <MapPin size={20} className="mt-0.5 shrink-0 text-brand-700" />
-            <div>
-              <p className="font-semibold text-ink-800">Address</p>
-              <p className="text-sm text-ink-500">
-                {contact.address.line1}, {contact.address.line2}, {contact.address.line3}
-              </p>
-            </div>
-          </Card>
+                <div className="flex items-start gap-3">
+                  <MapPin size={20} className="mt-0.5 shrink-0 text-brand-700" />
+                  <div className="text-sm leading-relaxed text-ink-500">
+                    {office.address.map((line) => (
+                      <p key={line}>{line}</p>
+                    ))}
+                  </div>
+                </div>
 
-          <Card className="flex items-start gap-3" hover={false}>
-            <Phone size={20} className="mt-0.5 shrink-0 text-brand-700" />
-            <div className="flex flex-col gap-1">
-              <p className="font-semibold text-ink-800">Phone</p>
-              {contact.phones.map((p) => (
-                <a key={p.value} href={`tel:${p.value}`} className="text-sm text-ink-500 hover:text-brand-700">
-                  {p.label}: {p.value}
-                </a>
-              ))}
-            </div>
-          </Card>
+                <div className="flex items-start gap-3">
+                  <Phone size={20} className="mt-0.5 shrink-0 text-brand-700" />
+                  <div className="flex flex-col gap-1">
+                    {office.phones.map((p) => (
+                      <p key={p.value} className="text-sm text-ink-500">
+                        <span className="font-semibold text-ink-800">{p.label}: </span>
+                        {p.value}
+                      </p>
+                    ))}
+                  </div>
+                </div>
 
-          <Card className="flex items-start gap-3" hover={false}>
-            <Mail size={20} className="mt-0.5 shrink-0 text-brand-700" />
-            <div className="flex flex-col gap-1">
-              <p className="font-semibold text-ink-800">Email</p>
-              {contact.emails.map((e) => (
-                <a key={e.value} href={`mailto:${e.value}`} className="text-sm text-ink-500 hover:text-brand-700">
-                  {e.label}: {e.value}
-                </a>
-              ))}
-            </div>
-          </Card>
+                {office.fax && (
+                  <div className="flex items-start gap-3">
+                    <Printer size={20} className="mt-0.5 shrink-0 text-brand-700" />
+                    <p className="text-sm text-ink-500">
+                      <span className="font-semibold text-ink-800">Fax No.: </span>
+                      {office.fax}
+                    </p>
+                  </div>
+                )}
 
-          <Card className="flex items-start gap-3" hover={false}>
-            <Clock size={20} className="mt-0.5 shrink-0 text-brand-700" />
-            <div>
-              <p className="font-semibold text-ink-800">Office Hours</p>
-              <p className="text-sm text-ink-500">{contact.officeHours}</p>
-            </div>
-          </Card>
-        </AnimatedSection>
+                <div className="flex items-start gap-3">
+                  <Mail size={20} className="mt-0.5 shrink-0 text-brand-700" />
+                  <div className="flex flex-col gap-1">
+                    {office.emails.map((e) => (
+                      <a key={e.value} href={`mailto:${e.value}`} className="text-sm text-ink-500 hover:text-brand-700">
+                        <span className="font-semibold text-ink-800">{e.label}: </span>
+                        {e.value}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </Card>
+            </AnimatedSection>
+          ))}
+        </div>
 
-        <AnimatedSection delay={0.1}>
-          <ImagePlaceholder caption="Campus Location Map" icon="building" tone="ink" className="h-full min-h-80" />
+        <AnimatedSection delay={0.15} className="lg:sticky lg:top-28 lg:self-start">
+          <div className="h-full min-h-96 overflow-hidden rounded-xl border border-ink-100 shadow-sm">
+            <iframe
+              title="Campus Location Map"
+              src={contact.mapEmbedUrl}
+              className="h-full min-h-96 w-full"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
         </AnimatedSection>
       </div>
     </div>
